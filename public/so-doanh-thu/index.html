@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sổ doanh thu hộ kinh doanh S1a, S2a: ghi, in, xuất Excel</title>
+<meta name="description" content="Ghi doanh thu hằng ngày trên điện thoại, tự cộng tháng, quý, năm, báo khi gần 1 tỷ, in theo mẫu S1a-HKD, S2a-HKD, xuất Excel. Dùng được khi mất mạng.">
+<link rel="canonical" href="https://sohokinhdoanh.pages.dev/so-doanh-thu/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:site_name" content="Sổ Hộ Kinh Doanh">
+<meta property="og:url" content="https://sohokinhdoanh.pages.dev/so-doanh-thu/">
+<meta property="og:title" content="Sổ doanh thu hộ kinh doanh S1a, S2a: ghi, in, xuất Excel">
+<meta property="og:description" content="Ghi doanh thu hằng ngày trên điện thoại, tự cộng tháng, quý, năm, báo khi gần 1 tỷ, in theo mẫu S1a-HKD, S2a-HKD, xuất Excel. Dùng được khi mất mạng.">
+<meta property="og:image" content="https://sohokinhdoanh.pages.dev/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Cuốn sổ bìa xanh, nhãn vở đề Sổ Hộ Kinh Doanh">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#17483d">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%2317483d' d='M3 1h26v30H3z'/%3E%3Cpath fill='%230e322a' d='M3 1h5v30H3z'/%3E%3Cpath fill='%23fff' d='M11 6h15v11H11z'/%3E%3Cpath stroke='%23472a7d' stroke-width='2' d='M13 10h11M13 14h7'/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="/a/icon-192.png?v=c32b4a773c">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preload" href="/a/asap-vietnamese-wght-normal.woff2?v=e6cd657011" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/a/trang.css?v=c7c13ceba3">
+<script src="/a/co-js.js?v=fd6af2172f"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Sổ doanh thu hộ kinh doanh S1a, S2a: ghi, in, xuất Excel", "url": "https://sohokinhdoanh.pages.dev/so-doanh-thu/", "inLanguage": "vi", "applicationCategory": "BusinessApplication", "operatingSystem": "Trình duyệt web", "browserRequirements": "Cần JavaScript", "description": "Ghi doanh thu hằng ngày trên điện thoại, tự cộng tháng, quý, năm, báo khi gần 1 tỷ, in theo mẫu S1a-HKD, S2a-HKD, xuất Excel. Dùng được khi mất mạng.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "VND"}, "author": {"@type": "Person", "name": "Nguyễn Văn Hiền"}}, {"@type": "FAQPage", "inLanguage": "vi", "mainEntity": [{"@type": "Question", "name": "Mất mạng có ghi được không?", "acceptedAnswer": {"@type": "Answer", "text": "Được. Mở trang này một lần khi có mạng, sau đó mất mạng vẫn mở và ghi được. Bạn có thể thêm trang vào màn hình chính để mở như một ứng dụng."}}, {"@type": "Question", "name": "Đổi điện thoại thì chuyển sổ thế nào?", "acceptedAnswer": {"@type": "Answer", "text": "Bấm Sao lưu ở máy cũ, gửi file sang máy mới, rồi bấm Khôi phục ở máy mới. Sổ không tự đồng bộ giữa hai máy."}}, {"@type": "Question", "name": "Khách trả hàng thì ghi sao?", "acceptedAnswer": {"@type": "Answer", "text": "Sổ không nhận số âm. Bạn mở dòng bán hôm đó và sửa lại số tiền. Trường hợp đã khai thuế rồi thì hỏi cơ quan thuế cách điều chỉnh."}}, {"@type": "Question", "name": "Số thuế trên bản in S2a tính thế nào?", "acceptedAnswer": {"@type": "Answer", "text": "Thuế của mỗi quý tính trên doanh thu cộng dồn từ tháng 1, trừ phần của các quý trước. Sổ chưa trừ mức giảm 30% thuế TNCN và mức giảm 20% tỷ lệ GTGT, vì hai khoản đó khai riêng và tuỳ mặt hàng. Doanh thu phải ghi đủ từ tháng 1 thì số mới đúng."}}]}]}</script>
+</head>
+<body>
+<a class="bo-qua" href="#noi-dung">Tới nội dung</a>
+<header class="dau"><div class="khung">
+<a class="nhan" href="/">Sổ Hộ Kinh Doanh</a>
+<button type="button" id="nut-muc" aria-expanded="false" aria-controls="muc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>Mục lục</button>
+<nav id="muc" aria-label="Các trang"><ul><li><a href="/">Tôi phải làm gì?</a></li><li><a href="/so-sanh-thue/">So sánh cách tính</a></li><li><a href="/so-doanh-thu/" aria-current="page">Sổ doanh thu</a></li><li><a href="/thong-bao-doanh-thu/">Thông báo doanh thu</a></li><li><a href="/muc-thue-suat/">Mức thuế suất</a></li><li><a href="/gioi-thieu/">Giới thiệu</a></li></ul></nav>
+</div></header>
+<main id="noi-dung"><div class="khung">
+<svg class="bieu-svg" aria-hidden="true"><symbol id="i-xoa" viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6 7l1 14h10l1-14M10 11v6M14 11v6"/></symbol></svg>
+<div class="so-dau"><h1>Sổ doanh thu</h1><button type="button" class="nut" id="b-cai" hidden>Cài lên màn hình chính</button></div>
+<div id="nhac" class="canh" role="status" hidden></div>
+<noscript><p class="canh">Sổ cần bật JavaScript mới ghi được.</p></noscript>
+<div id="so-app" class="so-luoi">
+<div class="cot">
+  <section id="moc" class="to" aria-label="Doanh thu so với mốc 1 tỷ">
+    <div class="moc-dong"><span id="m-nhan">Doanh thu năm</span><span id="m-tong">0 đ</span></div>
+    <div class="thanh" aria-hidden="true"><div id="m-thanh"></div></div>
+    <p class="goi" id="m-pt">Còn 1.000.000.000 đ nữa là tới mốc 1 tỷ</p>
+    <div id="m-canh"></div>
+  </section>
+  <form id="nhap" class="to" autocomplete="off" novalidate>
+    <h2 id="n-td">Ghi doanh thu</h2>
+    <div class="o"><label for="n-tien">Số tiền bán được</label><div class="cum"><input id="n-tien" class="tien" inputmode="numeric" enterkeyhint="done" aria-describedby="n-doc n-tien-loi"><button type="button" class="nut" id="n-000" aria-label="Thêm ba số không">000</button></div><p class="doc" id="n-doc"></p><p class="loi" id="n-tien-loi" role="alert" hidden></p></div>
+    <div class="o"><label for="n-ngay">Ngày</label><div class="cum"><input id="n-ngay" type="date" min="2000-01-01" max="2100-12-31" aria-describedby="n-ngay-loi"><button type="button" class="nut" data-ngay="0" aria-pressed="true">Hôm nay</button><button type="button" class="nut" data-ngay="1" aria-pressed="false">Hôm qua</button></div><p class="loi" id="n-ngay-loi" role="alert" hidden></p></div>
+    <div class="o"><label for="n-dg">Diễn giải (không bắt buộc)</label><input id="n-dg" name="dg" maxlength="300" enterkeyhint="done" placeholder="Ví dụ: bán lẻ trong ngày"></div>
+    <fieldset><legend>Tiền về qua</legend><div class="chon ba"><label><input type="radio" name="kenh" value="mat"><span>Tiền mặt</span></label><label><input type="radio" name="kenh" value="ck"><span>Chuyển khoản</span></label><label><input type="radio" name="kenh" value="san"><span>Sàn online</span></label></div></fieldset>
+    <fieldset><legend>Nhóm ngành</legend><div class="chon"><label><input type="radio" name="nhom" value="hang"><span>Bán hàng hoá</span></label><label><input type="radio" name="nhom" value="sx"><span>Sản xuất, vận tải, ăn uống</span></label><label><input type="radio" name="nhom" value="dv"><span>Dịch vụ</span></label><label><input type="radio" name="nhom" value="khac"><span>Việc khác</span></label></div></fieldset>
+    <details id="n-them"><summary>Thêm số chứng từ</summary><label for="n-so">Số hoá đơn hoặc phiếu thu</label><input id="n-so" name="so" maxlength="40"></details>
+    <div class="nut-hang"><button type="submit" class="nut chinh" id="n-luu">Ghi vào sổ</button><button type="button" class="nut" id="n-huy" hidden>Thôi sửa</button></div>
+  </form>
+</div>
+<div class="cot">
+  <section class="to" id="cuon-ds" aria-label="Các dòng đã ghi">
+    <div class="loc">
+      <div><label class="an" for="s-nam">Năm</label><select id="s-nam"></select></div>
+      <div><label class="an" for="s-ky">Kỳ</label><select id="s-ky"><option value="nam">Cả năm</option><optgroup label="Quý"><option value="q1">Quý 1</option><option value="q2">Quý 2</option><option value="q3">Quý 3</option><option value="q4">Quý 4</option></optgroup><optgroup label="Tháng"><option value="t1">Tháng 1</option><option value="t2">Tháng 2</option><option value="t3">Tháng 3</option><option value="t4">Tháng 4</option><option value="t5">Tháng 5</option><option value="t6">Tháng 6</option><option value="t7">Tháng 7</option><option value="t8">Tháng 8</option><option value="t9">Tháng 9</option><option value="t10">Tháng 10</option><option value="t11">Tháng 11</option><option value="t12">Tháng 12</option></optgroup></select></div>
+      <div><label class="an" for="s-q">Tìm trong sổ</label><input id="s-q" type="search" placeholder="Tìm tên hàng, số tiền, ngày" enterkeyhint="search"></div>
+    </div>
+    <p id="ds-tong" aria-live="polite"></p>
+    <div id="ds"></div>
+    <button type="button" class="nut" id="them-nua" hidden>Xem thêm</button>
+  </section>
+  <section class="to" id="tong"><h2 id="tong-td">Tổng năm</h2><p class="goi">Bấm vào một tháng hoặc quý để xem các dòng của kỳ đó.</p><ul id="tong-than"></ul><ul id="tong-nhom"></ul></section>
+  <section class="to viec"><h2>In, xuất và sao lưu</h2>
+    <p class="canh"><b>Sổ chỉ nằm trong trình duyệt trên máy này.</b> Không ai khác nhận được, kể cả chúng tôi. Vì vậy nếu bạn xoá dữ liệu duyệt web, gỡ trình duyệt hoặc mất máy thì sổ mất theo, chúng tôi không lấy lại được. Hãy sao lưu đều.</p>
+    <h3>Giữ sổ an toàn</h3>
+    <div class="nut-hang"><button type="button" class="nut chinh" id="x-luu">Sao lưu</button><span class="nut hop-file">Khôi phục<input type="file" id="f-json" accept=".json,application/json" aria-label="Khôi phục từ file sao lưu"></span></div>
+    <p class="goi" id="luu-luc"></p>
+    <h3>In và xuất</h3>
+    <div class="nut-hang"><button type="button" class="nut" id="x-in">In sổ hoặc lưu PDF</button><button type="button" class="nut" id="x-xlsx">Xuất Excel</button><button type="button" class="nut" id="x-csv">Xuất CSV</button></div>
+    <p class="goi">Excel và CSV lấy theo năm, kỳ đang chọn ở danh sách.</p>
+    <h3>Nhập nhiều dòng một lúc</h3>
+    <div class="nut-hang"><button type="button" class="nut" id="x-gop">Ghi gộp theo tháng</button><span class="nut hop-file">Nhập từ CSV<input type="file" id="f-csv" accept=".csv,.txt,text/csv,.xlsx" aria-label="Nhập từ file CSV"></span></div>
+    <p class="goi">Chỉ có con số từng tháng, hoặc bắt đầu dùng sổ giữa năm? Ghi gộp để tổng năm được đúng.</p>
+  </section>
+</div>
+</div>
+<article class="to bai khong-in">
+<h2>Sổ này dùng cho ai?</h2>
+<p>Hộ không phải nộp thuế dùng mẫu <b>S1a-HKD</b>: ngày, diễn giải, số tiền. Hộ nộp thuế GTGT và TNCN theo tỷ lệ trên doanh thu dùng mẫu <b>S2a-HKD</b>: ghi theo từng nhóm ngành, có dòng thuế. Cả hai mẫu nằm trong Thông tư 152/2025/TT-BTC. Hộ tính thuế theo tiền lãi cần bộ sổ S2b đến S2e có ghi chi phí, trang này chưa có.</p>
+<p>Thông tư cho phép giữ sổ trên giấy hoặc bản điện tử, tối thiểu 5 năm. Bố cục bản in dựa theo mẫu, nhưng chúng tôi không phải cơ quan ban hành; cán bộ thuế yêu cầu khác thì làm theo họ.</p>
+<h2>Điều cần biết khi dùng</h2>
+<h3 class="hoi">Mất mạng có ghi được không?</h3>
+<p>Được. Mở trang này một lần khi có mạng, sau đó mất mạng vẫn mở và ghi được. Bạn có thể thêm trang vào màn hình chính để mở như một ứng dụng.</p>
+<h3 class="hoi">Đổi điện thoại thì chuyển sổ thế nào?</h3>
+<p>Bấm Sao lưu ở máy cũ, gửi file sang máy mới, rồi bấm Khôi phục ở máy mới. Sổ không tự đồng bộ giữa hai máy.</p>
+<h3 class="hoi">Khách trả hàng thì ghi sao?</h3>
+<p>Sổ không nhận số âm. Bạn mở dòng bán hôm đó và sửa lại số tiền. Trường hợp đã khai thuế rồi thì hỏi cơ quan thuế cách điều chỉnh.</p>
+<h3 class="hoi">Số thuế trên bản in S2a tính thế nào?</h3>
+<p>Thuế của mỗi quý tính trên doanh thu cộng dồn từ tháng 1, trừ phần của các quý trước. Sổ chưa trừ mức giảm 30% thuế TNCN và mức giảm 20% tỷ lệ GTGT, vì hai khoản đó khai riêng và tuỳ mặt hàng. Doanh thu phải ghi đủ từ tháng 1 thì số mới đúng.</p>
+<p class="chua">Cách chia thuế theo quý này là cách chúng tôi hiểu quy định, chưa có văn bản hướng dẫn để đối chiếu. Hãy so với tờ khai trước khi nộp.</p>
+<p>Cần viết báo giá hay phiếu thu cho khách? Dùng <a href="https://taobaogia.pages.dev/">trang làm báo giá, phiếu thu</a> cùng tác giả rồi ghi số phiếu vào sổ.</p>
+</article>
+<section class="to nguon khong-in"><h2>Nguồn</h2><ul><li><a href="https://congbaocdn.chinhphu.vn/180507251028987904/2026/1/28/final-152signed-17695739990221209521402.pdf" rel="noopener">Thông tư 152/2025/TT-BTC</a>: mẫu sổ S1a, S2a; bản trên Công báo.</li><li><a href="https://thuvienphapluat.vn/documents/law.aspx?id=Q%3DpnMU16VTTm" rel="noopener">Nghị định 68/2026/NĐ-CP</a>: thuế hộ kinh doanh, hạn khai, hoá đơn, cách chọn phương pháp.</li><li><a href="https://thuvienphapluat.vn/documents/law.aspx?id=k%3DpBek9EZ3Tn" rel="noopener">Nghị định 141/2026/NĐ-CP</a>: nâng mức 500 triệu lên 1 tỷ.</li></ul><p>Cập nhật 29/12/2026. Trang tham khảo do cá nhân làm, không phải của cơ quan thuế và không thay cho tư vấn thuế. Quy định có thể thay đổi, khi cần chắc chắn hãy hỏi cơ quan thuế quản lý bạn. <a href="/gioi-thieu/">Cách chúng tôi kiểm tra số liệu</a></p></section>
+<dialog id="d-in" aria-labelledby="i-td"><h2 id="i-td">In sổ hoặc lưu PDF</h2>
+  <fieldset><legend>Mẫu sổ</legend><div class="chon"><label><input type="radio" name="mau" value="S1a" checked><span>S1a: không phải nộp thuế</span></label><label><input type="radio" name="mau" value="S2a"><span>S2a: nộp thuế theo tỷ lệ</span></label></div></fieldset>
+  <div class="o"><label for="i-ky">Kỳ in, <span id="i-nam"></span></label><select id="i-ky"><option value="nam">Cả năm</option><option value="q1">Quý 1</option><option value="q2">Quý 2</option><option value="q3">Quý 3</option><option value="q4">Quý 4</option><option value="t1">Tháng 1</option><option value="t2">Tháng 2</option><option value="t3">Tháng 3</option><option value="t4">Tháng 4</option><option value="t5">Tháng 5</option><option value="t6">Tháng 6</option><option value="t7">Tháng 7</option><option value="t8">Tháng 8</option><option value="t9">Tháng 9</option><option value="t10">Tháng 10</option><option value="t11">Tháng 11</option><option value="t12">Tháng 12</option></select></div>
+  <label class="tich"><input type="checkbox" id="i-gop"><span>Gộp mỗi ngày thành một dòng cho ngắn</span></label>
+  <div class="o" id="o-tru" hidden><label for="i-tru">Trừ 1 tỷ ở nhóm nào trước?</label><select id="i-tru"></select><p class="goi" id="i-khoang"></p></div>
+  <div id="i-canh"></div>
+  <div class="hai-o">
+    <div class="o"><label for="i-ten">Tên hộ kinh doanh</label><input id="i-ten" maxlength="200"></div>
+    <div class="o"><label for="i-mst">Mã số thuế</label><input id="i-mst" maxlength="20"></div>
+    <div class="o"><label for="i-diaChi">Địa chỉ</label><input id="i-diaChi" maxlength="300"></div>
+    <div class="o"><label for="i-diaDiem">Địa điểm kinh doanh (nếu khác)</label><input id="i-diaDiem" maxlength="300"></div>
+  </div>
+  <p class="goi">Muốn lưu PDF: trong hộp in, chọn máy in là “Lưu dưới dạng PDF”.</p>
+  <div class="d-chan"><button type="button" class="nut" data-dong>Đóng</button><button type="button" class="nut chinh" id="i-in">In sổ</button></div>
+</dialog>
+<dialog id="d-csv" aria-labelledby="c-td"><h2 id="c-td">Xem trước file CSV</h2>
+  <details id="c-cot"><summary>Chọn lại cột</summary>
+  <div class="hai-o">
+    <div class="o"><label for="c-1">Cột ngày</label><select id="c-1" data-cot="ngay"></select></div><div class="o"><label for="c-2">Cột số tiền</label><select id="c-2" data-cot="tien"></select></div>
+    <div class="o"><label for="c-3">Cột diễn giải</label><select id="c-3" data-cot="dg"></select></div><div class="o"><label for="c-4">Cột nhóm ngành</label><select id="c-4" data-cot="nhom"></select></div>
+    <div class="o"><label for="c-5">Cột kênh bán</label><select id="c-5" data-cot="kenh"></select></div><div class="o"><label for="c-6">Cột số chứng từ</label><select id="c-6" data-cot="so"></select></div>
+  </div></details>
+<div class="o"><label for="c-nhom">Dòng không ghi nhóm thì xếp vào</label><select id="c-nhom"><option value="hang">Bán hàng hoá</option><option value="sx">Sản xuất, vận tải, ăn uống</option><option value="dv">Dịch vụ</option><option value="khac">Việc khác</option></select></div>
+  <label class="tich" id="o-trung"><input type="checkbox" id="c-trung" checked><span id="c-trungso"></span></label>
+  <div id="c-xem" aria-live="polite"></div>
+  <div class="d-chan"><button type="button" class="nut" data-dong>Đóng</button><button type="button" class="nut chinh" id="c-ghi">Ghi</button></div>
+</dialog>
+<dialog id="d-json" aria-labelledby="j-td"><h2 id="j-td">Khôi phục sổ</h2><p id="k-noi"></p><p class="goi">Gộp: giữ cả sổ trên máy và file, dòng nào có ở cả hai thì lấy bản sửa sau. Thay hết: bỏ sổ trên máy, chỉ dùng file.</p>
+  <div class="d-chan"><button type="button" class="nut" data-dong>Đóng</button><button type="button" class="nut" id="k-thay">Thay hết</button><button type="button" class="nut chinh" id="k-gop">Gộp vào sổ</button></div>
+</dialog>
+<dialog id="d-gop" aria-labelledby="g-td"><h2 id="g-td">Ghi gộp theo tháng</h2><p>Điền tổng tiền bán của từng tháng. Mỗi tháng thành một dòng trong sổ, ghi vào ngày cuối tháng.</p>
+  <div class="hai-o"><div class="o"><label for="g-nam">Năm</label><select id="g-nam"><option>2025</option><option>2026</option><option>2027</option></select></div>
+  <div class="o"><label for="g-nhom">Nhóm ngành</label><select id="g-nhom"><option value="hang">Bán hàng hoá</option><option value="sx">Sản xuất, vận tải, ăn uống</option><option value="dv">Dịch vụ</option><option value="khac">Việc khác</option></select></div>
+  <div class="o"><label for="g-kenh">Tiền về qua</label><select id="g-kenh"><option value="mat">Tiền mặt</option><option value="ck">Chuyển khoản</option><option value="san">Sàn online</option></select></div></div>
+  <div id="g-thang"></div><p id="g-cong" aria-live="polite"></p>
+  <div class="d-chan"><button type="button" class="nut" data-dong>Đóng</button><button type="button" class="nut chinh" id="g-ghi" disabled>Ghi vào sổ</button></div>
+</dialog>
+</div></main>
+<footer class="chan khong-in"><div class="khung">
+<p>Sổ Hộ Kinh Doanh là trang độc lập do Nguyễn Văn Hiền làm, không thuộc cơ quan thuế hay cơ quan nhà nước nào.</p>
+<ul><li><a href="/">Tôi phải làm gì?</a></li><li><a href="/so-sanh-thue/">So sánh cách tính</a></li><li><a href="/so-doanh-thu/" aria-current="page">Sổ doanh thu</a></li><li><a href="/thong-bao-doanh-thu/">Thông báo doanh thu</a></li><li><a href="/muc-thue-suat/">Mức thuế suất</a></li><li><a href="/gioi-thieu/">Giới thiệu</a></li></ul>
+<div class="tien-nho"><p>Trang miễn phí. Nếu bạn định mua sắm trên Shopee, có thể đi qua <a href="https://s.shopee.vn/3BA1q7hrAN" target="_blank" rel="sponsored noopener">link Shopee này</a>. Đây là link tiếp thị liên kết: tác giả có thể được nhận hoa hồng.</p>
+<details><summary>Ủng hộ tác giả</summary><div class="qr"><img src="/a/qr.png?v=cbcd8522c5" width="132" height="132" loading="lazy" alt="Mã VietQR chuyển khoản tới NGUYỄN VĂN HIỀN"><p>Quét bằng app ngân hàng.<br>Người nhận: NGUYỄN VĂN HIỀN</p></div></details></div>
+</div></footer>
+<div id="bao" role="status" hidden></div>
+<div id="to-in"></div>
+<script src="/a/thue.js?v=a01502c05e"></script>
+<script src="/a/so.js?v=e853b18c73"></script>
+<script src="/a/chung.js?v=5d748c0b95"></script>
+<script src="/a/xlsx.js?v=e867222450"></script>
+<script src="/a/kho.js?v=ce1a417528"></script>
+<script src="/a/so-trang.js?v=135127648d"></script>
+</body>
+</html>
