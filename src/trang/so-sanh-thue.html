@@ -1,0 +1,39 @@
+<div class="mo-dau"><h1>So sánh hai cách tính thuế thu nhập cá nhân</h1>
+<p>Thuế thu nhập cá nhân (TNCN) của hộ kinh doanh có hai cách tính: theo doanh thu, hoặc theo tiền lãi. Nhập số của bạn để xem từng bước.</p></div>
+<div class="to">
+<form id="ss" autocomplete="off" novalidate>
+  <div class="hai-o">
+    <div class="o"><label for="s-dt">Doanh thu cả năm</label><input id="s-dt" class="tien" inputmode="numeric" value="2.000.000.000"><p class="doc" id="s-dtdoc"></p></div>
+    <div class="o"><label for="s-cp">Chi phí có hoá đơn, chứng từ</label><input id="s-cp" class="tien" inputmode="numeric" placeholder="Có thể để trống"><p class="doc" id="s-cpdoc"></p></div>
+    <div class="o"><label for="s-nhom">Nhóm ngành</label><select id="s-nhom" name="nhom"><option value="hang">Bán hàng hoá</option><option value="sx">Sản xuất, vận tải, ăn uống, xây dựng có vật liệu</option><option value="dv">Dịch vụ, xây dựng không có vật liệu</option><option value="khac">Việc khác</option></select></div>
+    <fieldset><legend>Năm tính thuế</legend><div class="chon"><label><input type="radio" name="nam" value="2026" checked><span>2026</span></label><label><input type="radio" name="nam" value="2027"><span>2027</span></label></div></fieldset>
+  </div>
+  <label class="tich"><input type="checkbox" name="giam20"><span>Toàn bộ hàng của tôi thuộc diện giảm thuế GTGT năm 2026 và tôi có xuất hoá đơn <span class="goi">(giảm 20% tỷ lệ GTGT, hết hạn 31/12/2026)</span></span></label>
+  <p class="goi" id="s-g20ghi" hidden>Năm 2027 chưa có quy định nào kéo dài mức giảm này, nên không áp dụng.</p>
+</form>
+</div>
+<div class="to bai" id="s-kq" aria-live="polite"><p class="cho">Phần tính cần bật JavaScript.</p></div>
+<article class="to bai">
+<h2>Trước khi chọn, xem bạn có đủ điều kiện không</h2>
+<ul>
+<li><b>Doanh thu của năm.</b> Năm 2026, chỉ hộ trên 1 tỷ đến 3 tỷ được chọn. Từ năm 2027, trên 1 tỷ đến 10 tỷ được chọn. Vượt mức đó thì bắt buộc tính theo tiền lãi.</li>
+<li><b>Chi phí phải có chứng từ.</b> Hàng mua chợ, thuê người trả tiền mặt không giấy tờ có thể không được trừ. Chi phí nào được chấp nhận là việc của cơ quan thuế, trang này không quyết được.</li>
+<li><b>Giữ ít nhất 2 năm liên tục.</b> Đã chọn tính theo tiền lãi thì không đổi lại ngay năm sau, kể cả khi năm sau lãi cao và cách kia lợi hơn.</li>
+<li><b>Quyết toán hằng năm.</b> Tính theo tiền lãi thì sau mỗi năm phải làm quyết toán, tức là tính lại thuế cả năm, chậm nhất ngày 31/3.</li>
+<li><b>Ghi sổ nhiều hơn.</b> Cách theo tiền lãi dùng bộ sổ S2b đến S2e, ghi cả chi phí. Cách theo doanh thu chỉ cần sổ S2a.</li>
+</ul>
+<h2>Giảm 30% thuế TNCN</h2>
+<p>Năm 2026 và 2027, hộ có doanh thu năm không quá 10 tỷ được giảm 30% thuế TNCN từ kinh doanh, dù tính theo cách nào. Phải khai trên Mẫu 01 của Nghị định 398/2026 kèm tờ khai thuế. Nếu cuối cùng doanh thu cả năm vượt 10 tỷ thì phải nộp lại phần đã giảm.</p>
+<p>Vì áp dụng như nhau cho cả hai cách nên khoản giảm này không làm đổi điểm hai cách bằng nhau.</p>
+<h2>Giảm thuế GTGT năm 2026</h2>
+<p>Đến hết 31/12/2026, hộ tính thuế theo tỷ lệ được giảm 20% tỷ lệ GTGT khi xuất hoá đơn cho hàng hoá, dịch vụ thuộc diện giảm. Không được giảm: viễn thông, tài chính, ngân hàng, chứng khoán, bảo hiểm, bất động sản, sản phẩm kim loại, khai khoáng (trừ than), hàng chịu thuế tiêu thụ đặc biệt (trừ xăng). Bán cả hai loại hàng thì số thật nằm giữa hai kết quả.</p>
+<h2>Những gì phép tính này bỏ qua</h2>
+<ul>
+<li>Chỉ tính cho một nhóm ngành. Có nhiều nhóm thì xem <a href="/muc-thue-suat/#nhieu-nganh">phần nhiều ngành nghề</a>.</li>
+<li>Không tính số thuế mà sàn thương mại điện tử đã trừ sẵn và nộp thay bạn.</li>
+<li>Không tự trừ thuế GTGT vào chi phí, không tính chuyện chuyển lỗ sang năm sau.</li>
+<li>Thuế suất cách 2 theo mức doanh thu cả năm: đến 3 tỷ là 15%, trên 3 đến 50 tỷ là 17%, trên 50 tỷ là 20%.</li>
+</ul>
+<p class="chua">Mức được chọn đến 10 tỷ từ năm 2027 chúng tôi mới đọc qua nguồn thứ cấp, chưa đối chiếu được văn bản gốc. Hỏi cơ quan thuế trước khi đăng ký cách tính cho năm 2027.</p>
+</article>
+{{nguon:nd68,nd141,nd398,gtgt,l33}}

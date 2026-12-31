@@ -1,0 +1,48 @@
+<div class="mo-dau"><h1>Hộ kinh doanh của tôi phải làm gì về thuế?</h1></div>
+<div class="hoi-dap">
+<form id="hoi" class="to" autocomplete="off" novalidate>
+  <div class="o"><label for="h-dt">Doanh thu cả năm (chưa trừ vốn)</label><input id="h-dt" class="tien" inputmode="numeric" enterkeyhint="done" aria-describedby="h-doc"><p class="doc" id="h-doc" aria-live="polite"></p></div>
+  <div class="o"><label for="h-nhom">Bạn làm nghề gì?</label><select id="h-nhom" name="nhom"><option value="hang">Bán hàng: tạp hoá, quần áo, bán online</option><option value="sx">Quán ăn, sản xuất, vận tải, xây dựng có vật liệu</option><option value="dv">Dịch vụ: cắt tóc, lưu trú, làm công không vật liệu</option><option value="khac">Việc khác</option></select></div>
+  <div class="luoi">
+    <div class="o"><label for="h-nam">Tính cho năm</label><select id="h-nam"><option value="2026">2026</option><option value="2027">2027</option></select></div>
+    <div class="o" id="o-moi"><label for="h-moi">Mở từ khi nào?</label><select id="h-moi"><option value="">Trước 2026</option><option value="h1">Nửa đầu 2026</option><option value="h2">Nửa cuối 2026</option></select></div>
+  </div>
+</form>
+<div id="ket-qua">
+  <dl class="trang-so" id="kq" aria-live="polite">
+    <div><dt>Hạn gần nhất</dt><dd id="k-han"></dd></div>
+    <div><dt>Thuế phải nộp</dt><dd id="k-thue"></dd></div>
+    <div><dt>Cần nộp gì</dt><dd id="k-nop"></dd></div>
+    <div><dt>Ghi sổ nào</dt><dd id="k-so"></dd></div>
+    <div><dt>Hoá đơn điện tử</dt><dd id="k-hd"></dd></div>
+  </dl>
+  <div id="k-di"></div>
+</div>
+</div>
+<noscript><p class="canh">Phần tính cần bật JavaScript. Nội dung bên dưới vẫn đọc được.</p></noscript>
+
+<article class="to bai">
+<h2>Hai loại thuế hay gặp</h2>
+<p><b>Thuế GTGT</b> (giá trị gia tăng, hay gọi là VAT) tính trên tiền bán hàng. <b>Thuế TNCN</b> (thu nhập cá nhân) tính trên phần thu nhập từ việc buôn bán. Hộ có doanh thu năm từ 1 tỷ đồng trở xuống không phải nộp cả hai.</p>
+<p>Từ 01/01/2026 không còn thuế khoán (Nghị quyết 198/2025/QH15, Điều 10), tức là không còn chuyện cán bộ thuế ấn định một số cố định mỗi tháng. Bạn tự ghi doanh thu, tự khai.</p>
+<h2>Tra nhanh theo doanh thu năm</h2>
+<table class="bang xep">
+<thead><tr><th scope="col">Doanh thu năm</th><th scope="col">Thuế</th><th scope="col">Việc phải làm</th></tr></thead>
+<tbody>
+<tr><th scope="row">Từ 1 tỷ trở xuống</th><td data-n="Thuế">Không nộp GTGT, TNCN</td><td data-n="Việc">Thông báo doanh thu, chậm nhất 31/01 năm sau. Ghi sổ S1a-HKD.</td></tr>
+<tr><th scope="row">Trên 1 tỷ đến 3 tỷ</th><td data-n="Thuế">GTGT trên toàn bộ doanh thu. TNCN được chọn một trong hai cách</td><td data-n="Việc">Khai thuế theo quý. Dùng hoá đơn điện tử. Ghi sổ S2a, hoặc S2b đến S2e.</td></tr>
+<tr><th scope="row">Trên 3 tỷ đến 10 tỷ</th><td data-n="Thuế">Năm 2026: TNCN chỉ tính theo tiền lãi. Từ năm 2027: được chọn</td><td data-n="Việc">Khai thuế theo quý. Tính theo tiền lãi thì quyết toán (tính lại cả năm) chậm nhất 31/3 năm sau.</td></tr>
+<tr><th scope="row">Trên 10 tỷ</th><td data-n="Thuế">TNCN tính theo tiền lãi, không được giảm 30%</td><td data-n="Việc">Khai theo quý, trên 50 tỷ thì khai theo tháng. Quyết toán chậm nhất 31/3 năm sau.</td></tr>
+</tbody></table>
+<h2>Câu hỏi thường gặp</h2>
+<h3 class="hoi">Không phải nộp thuế thì có phải báo gì không?</h3>
+<p>Có. Hộ có doanh thu năm từ 1 tỷ trở xuống vẫn phải gửi thông báo doanh thu, mẫu 01/TKN-CNKD. Với năm 2026, hạn là 31/01/2027, rơi vào Chủ nhật.</p>
+<h3 class="hoi">Doanh thu là tiền bán hay tiền lãi?</h3>
+<p>Là tiền bán hàng, chưa trừ tiền vốn, tiền thuê chỗ hay tiền công. Bán 900 triệu mà lãi 100 triệu thì doanh thu vẫn là 900 triệu. Tính cả tiền mặt, chuyển khoản và bán qua sàn.</p>
+<h3 class="hoi">Đang giữa năm mà vượt 1 tỷ thì sao?</h3>
+<p>Bạn phải khai thuế từ quý bị vượt, tính trên doanh thu cộng dồn từ tháng 1, và đăng ký hoá đơn điện tử trong 30 ngày kể từ ngày cuối của kỳ tính thuế đó.</p>
+<h3 class="hoi">Có nhiều cửa hàng thì mỗi nơi được 1 tỷ à?</h3>
+<p>Không. Cả hộ chỉ được trừ 1 tỷ một lần trong năm, cộng tất cả ngành nghề và địa điểm.</p>
+<p class="chua">Trang này không tính cho thuê nhà, đại lý bảo hiểm, xổ số, bán hàng đa cấp, và các trường hợp có quy định riêng.</p>
+</article>
+{{nguon:nd68,nd141,nd398,tt152,l33,tt50}}
