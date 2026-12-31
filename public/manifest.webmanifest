@@ -1,0 +1,38 @@
+{
+ "name": "Sổ Hộ Kinh Doanh",
+ "short_name": "Sổ hộ KD",
+ "description": "Ghi doanh thu hằng ngày cho hộ kinh doanh, dùng được khi mất mạng.",
+ "lang": "vi",
+ "id": "/so-doanh-thu/",
+ "start_url": "/so-doanh-thu/",
+ "scope": "/",
+ "display": "standalone",
+ "background_color": "#e3e9e6",
+ "theme_color": "#17483d",
+ "icons": [
+  {
+   "src": "/a/icon-192.png?v=c32b4a773c",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/a/icon-192.png?v=c32b4a773c",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "/a/icon-512.png?v=d49a69ef1a",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/a/icon-512.png?v=d49a69ef1a",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
